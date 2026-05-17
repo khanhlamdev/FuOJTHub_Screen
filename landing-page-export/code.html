@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OJT Hub - FPT University Internship Marketplace</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-surface": "#2f2e43",
+                      "primary-container": "#f37021",
+                      "background": "#fcf8ff",
+                      "outline": "#8c7166",
+                      "surface-container": "#efecff",
+                      "on-surface-variant": "#584237",
+                      "surface-container-low": "#f5f2ff",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary": "#346b00",
+                      "secondary-fixed-dim": "#9dcaff",
+                      "on-tertiary-fixed-variant": "#265100",
+                      "on-error-container": "#93000a",
+                      "on-surface": "#1a1a2e",
+                      "outline-variant": "#e0c0b2",
+                      "primary-fixed-dim": "#ffb693",
+                      "on-secondary-container": "#004270",
+                      "on-primary-fixed": "#341000",
+                      "on-error": "#ffffff",
+                      "surface-dim": "#dad7f3",
+                      "surface-tint": "#a04100",
+                      "primary": "#a04100",
+                      "on-primary-container": "#541f00",
+                      "secondary": "#0062a2",
+                      "secondary-container": "#62b0fe",
+                      "surface-variant": "#e2e0fc",
+                      "on-tertiary-container": "#183600",
+                      "on-primary-fixed-variant": "#7a3000",
+                      "tertiary-fixed": "#acf771",
+                      "inverse-primary": "#ffb693",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-container": "#63a82c",
+                      "on-primary": "#ffffff",
+                      "primary-fixed": "#ffdbcb",
+                      "surface-bright": "#fcf8ff",
+                      "inverse-on-surface": "#f2efff",
+                      "error": "#ba1a1a",
+                      "secondary-fixed": "#d1e4ff",
+                      "on-secondary": "#ffffff",
+                      "on-secondary-fixed-variant": "#00497c",
+                      "surface-container-highest": "#e2e0fc",
+                      "surface": "#fcf8ff",
+                      "tertiary-fixed-dim": "#91da59",
+                      "on-secondary-fixed": "#001d35",
+                      "on-background": "#1a1a2e",
+                      "surface-container-high": "#e8e5ff",
+                      "on-tertiary-fixed": "#0b2000",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "base": "8px",
+                      "margin-mobile": "16px",
+                      "section-gap": "64px",
+                      "margin-desktop": "32px"
+              },
+              "fontFamily": {
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+      </style>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md w-full m-0 p-0 overflow-x-hidden">
+<!-- Header -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-gutter h-16 bg-surface/80 backdrop-blur-xl border-b border-outline-variant/20 shadow-sm transition-all duration-300">
+<div class="flex items-center gap-2">
+<img alt="OJT Hub Logo" class="h-8 w-auto" src="data:image/png;base64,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"/>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#features">Features</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#how-it-works">How it Works</a>
+<a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="#statistics">Statistics</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary-container text-white px-6 py-2 rounded-full font-label-md text-label-md hover:scale-[1.02] hover:bg-primary transition-all shadow-md">Get Started</button>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center justify-center pt-16">
+<div class="absolute inset-0 z-0 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZvH3rPnESjQluSfjsANkYIvfFObgpCAGL1meMcwp_VM6AegfX39ZDOvKtcrsDQyIixY0HEhersj3ecV1ImjYNdX8ADeX_q6aBPj5bsRLGTJKGxUnONrzZqt0s4qi4OQgaeVTpn6r5uKxb4k_wmitgE-ygIHOwAtgv1jc28Ai_pdhyDUpGEUkGBWkltUhA6XC3FCW4N_3DZrkLuT7-iz4BPGSAWFwpqcoJMqQ8D55cLtsxOXm1ri0nG4UpzvT93G_OSTjMDNQCMJs');">
+<div class="absolute inset-0" style="background-color: rgba(0, 30, 60, 0.72);"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex flex-col lg:flex-row items-center gap-12 pt-12 lg:pt-0">
+<div class="flex-1 text-center lg:text-left">
+<h1 class="font-display-lg text-display-lg text-white mb-4 leading-tight">
+                    OJT Hub
+                </h1>
+<p class="font-headline-sm text-headline-sm text-white/90 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    FPT University Internship Marketplace
+                </p>
+<div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+<button class="w-full sm:w-auto bg-primary-container text-white px-8 py-3 rounded-full font-label-md text-label-md hover:scale-[1.02] hover:bg-primary transition-all shadow-lg flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">school</span>
+                        Student Login
+                    </button>
+<button class="w-full sm:w-auto bg-secondary text-white px-8 py-3 rounded-full font-label-md text-label-md hover:scale-[1.02] hover:bg-on-secondary-container transition-all shadow-lg flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">business_center</span>
+                        Employer Login
+                    </button>
+<button class="w-full sm:w-auto bg-transparent border-2 border-secondary text-secondary-fixed px-8 py-3 rounded-full font-label-md text-label-md hover:bg-secondary/10 transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 0;">admin_panel_settings</span>
+                        Admin Login
+                    </button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-md lg:max-w-sm ml-auto mt-12 lg:mt-0">
+<div class="glass-panel p-6 rounded-2xl shadow-2xl relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300">
+<div class="absolute -top-10 -right-10 w-32 h-32 bg-primary/20 rounded-full blur-2xl group-hover:bg-primary/30 transition-colors"></div>
+<div class="absolute -bottom-10 -left-10 w-32 h-32 bg-secondary/20 rounded-full blur-2xl group-hover:bg-secondary/30 transition-colors"></div>
+<div class="relative z-10 space-y-6">
+<div class="border-b border-white/20 pb-4">
+<div class="inline-flex items-center gap-2 bg-primary/10 text-primary-fixed-dim px-3 py-1 rounded-full text-label-sm font-label-sm mb-2 border border-primary/20 backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px]">calendar_month</span>
+                                ACTIVE SEMESTER
+                            </div>
+<h3 class="font-headline-md text-headline-md text-white font-bold">Summer 2026</h3>
+</div>
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-white/80 flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">apartment</span> Companies</span>
+<span class="font-headline-sm text-headline-sm text-white font-bold">120+</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-white/80 flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">group</span> Students</span>
+<span class="font-headline-sm text-headline-sm text-white font-bold">500+</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body-md text-body-md text-white/80 flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">work</span> Jobs</span>
+<span class="font-headline-sm text-headline-sm text-white font-bold">85+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Company Strip -->
+<section class="py-8 bg-surface-container border-b border-outline-variant/30 relative z-20">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-6">Trusted by leading companies</p>
+<div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+<img alt="FPT Software" class="h-8 md:h-10 object-contain mix-blend-multiply" data-alt="Corporate logo of FPT Software on a clean white background. High resolution, sharp edges, professional tech company aesthetic. Soft even lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzVji7pJg4FjTxi12OeL5kdz1_Tv8_yjkf7JJ68DcJx8IHr7cukArdrY53JvV2BZvr8rUAAhZK0MDqpQ9qybyp43vzXBfqhte7iow0VOekXZc0osTrFObDNPaUCwKCrPqcjzxNaGHe6ogkxki1hNRwAu8QkGRqjUayhc46LPlfsayapzU2qvZWjbdJ4-HJQJkBYVPCha5-PNmS8eIprKZeUogVAFInZ72kOPEW_xOAfoeDJdnIpC3ReNi-kLZhDpDcgI9nidUO4s8"/>
+<img alt="NashTech" class="h-8 md:h-10 object-contain mix-blend-multiply" data-alt="Corporate logo of NashTech on a clean white background. High resolution, sharp edges, professional tech company aesthetic. Soft even lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCC3_6GYxiAGYBXVQV_hocs2dFnwoycvEOYKFglqerZoAg3A-AQdzknPaHhPshXZhxShiZDP_ztnYFEOReJMRycHD65Istx3yt2NO6HiW8Fn2zxaDCNEAhtpNrcqecb7mYqEFEdbpwwwmab8RIxzHfZaykWMA-WpjzvVJuCFHhlf2ses7X7IOJ86UQn7tR00nT0McVDzkibXti2NeJIqcFt42InvrqYlSD7zljMwC5pBZLA0Z21s9dJGdTe47S_SJsBBpesykHL8mE"/>
+<img alt="KMS Technology" class="h-8 md:h-10 object-contain mix-blend-multiply" data-alt="Corporate logo of KMS Technology on a clean white background. High resolution, sharp edges, professional tech company aesthetic. Soft even lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlkooXIzF5xD0GvUweUEZOYM6mTZHvtVr-fHMcEFtQ0ub0JjZNXo8NhObAuxGI72sVKZd4Qy6hpC08-zAONfWc94RfGNX1ySW2XlTBbT__FaP46h1FeJDTTsDpTDZvB9GrW4r8gshPZYW3YjhwAvImWCB2YGAmvxAS2OKXX1lHz8Jedo86OIV8u5GlwA37mZYTzA2FbZDNkv3mnDUiz6KkPEkoHy3eGL7Bvh6F8Qut_Q20UQRFMg-eVQjhMLqIC9uYprLQuD8bUuU"/>
+</div>
+</div>
+</section>
+<!-- Features Section -->
+<section class="py-section-gap bg-surface-container-lowest relative" id="features">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg md:font-display-lg md:text-display-lg text-on-surface mb-4">Core Capabilities</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Everything you need to manage the complete internship lifecycle in one unified platform.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] hover:shadow-lg border-l-4 border-primary-container relative group overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px] text-primary" style="font-variation-settings: 'FILL' 1;">date_range</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Semester Management</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Configure timelines, manage cohorts, and oversee the entire OJT period structure with precision.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] hover:shadow-lg border-l-4 border-secondary relative group overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 bg-secondary/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px] text-secondary" style="font-variation-settings: 'FILL' 1;">post_add</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Company Posting</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Streamlined interface for industry partners to publish roles, manage requirements, and review candidates.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] hover:shadow-lg border-l-4 border-tertiary-container relative group overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 bg-tertiary-container/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">assignment_ind</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Student Applications</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Empower students to discover opportunities, track application status, and manage their OJT journey.</p>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] hover:shadow-lg border-l-4 border-inverse-surface relative group overflow-hidden transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 bg-inverse-surface/10 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[24px] text-inverse-surface" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Admin Analytics</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Comprehensive dashboards providing deep insights into placement rates, company engagement, and student success.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Section (Gradient) -->
+<section class="py-section-gap relative overflow-hidden bg-gradient-to-r from-primary/90 to-secondary/90" id="statistics">
+<div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+<div class="glass-panel p-6 rounded-2xl">
+<div class="font-display-lg text-display-lg text-white mb-2 font-bold drop-shadow-md">10k+</div>
+<div class="font-label-md text-label-md text-white/80 uppercase tracking-widest">Students Placed</div>
+</div>
+<div class="glass-panel p-6 rounded-2xl">
+<div class="font-display-lg text-display-lg text-white mb-2 font-bold drop-shadow-md">500+</div>
+<div class="font-label-md text-label-md text-white/80 uppercase tracking-widest">Partner Companies</div>
+</div>
+<div class="glass-panel p-6 rounded-2xl">
+<div class="font-display-lg text-display-lg text-white mb-2 font-bold drop-shadow-md">95%</div>
+<div class="font-label-md text-label-md text-white/80 uppercase tracking-widest">Satisfaction Rate</div>
+</div>
+<div class="glass-panel p-6 rounded-2xl">
+<div class="font-display-lg text-display-lg text-white mb-2 font-bold drop-shadow-md">15+</div>
+<div class="font-label-md text-label-md text-white/80 uppercase tracking-widest">Semesters Managed</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-8 px-gutter flex flex-col md:flex-row justify-between items-center gap-4 bg-surface-container-lowest border-t border-outline-variant/30">
+<div class="flex items-center gap-4">
+<img alt="OJT Hub Logo" class="h-6 w-auto grayscale opacity-80" src="data:image/png;base64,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"/>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center md:text-left">
+            © 2024 OJT Hub — Powered by FPT University. All rights reserved.
+         </p>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Contact Support</a>
+</div>
+</footer>
+</body></html>

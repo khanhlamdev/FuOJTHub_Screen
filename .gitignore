@@ -1,0 +1,15 @@
+# Claude Code local config
+.claude/
+
+# Memory files
+memory/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+prd_output.md

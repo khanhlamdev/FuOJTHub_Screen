@@ -1,0 +1,959 @@
+<?xml version="1.0" encoding="UTF-8"?><w:document xmlns:wpc="http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas" xmlns:cx="http://schemas.microsoft.com/office/drawing/2014/chartex" xmlns:cx1="http://schemas.microsoft.com/office/drawing/2015/9/8/chartex" xmlns:cx2="http://schemas.microsoft.com/office/drawing/2015/10/21/chartex" xmlns:cx3="http://schemas.microsoft.com/office/drawing/2016/5/9/chartex" xmlns:cx4="http://schemas.microsoft.com/office/drawing/2016/5/10/chartex" xmlns:cx5="http://schemas.microsoft.com/office/drawing/2016/5/11/chartex" xmlns:cx6="http://schemas.microsoft.com/office/drawing/2016/5/12/chartex" xmlns:cx7="http://schemas.microsoft.com/office/drawing/2016/5/13/chartex" xmlns:cx8="http://schemas.microsoft.com/office/drawing/2016/5/14/chartex" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:aink="http://schemas.microsoft.com/office/drawing/2016/ink" xmlns:am3d="http://schemas.microsoft.com/office/drawing/2017/model3d" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:oel="http://schemas.microsoft.com/office/2019/extlst" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp14="http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:w14="http://schemas.microsoft.com/office/word/2010/wordml" xmlns:w15="http://schemas.microsoft.com/office/word/2012/wordml" xmlns:w16cex="http://schemas.microsoft.com/office/word/2018/wordml/cex" xmlns:w16cid="http://schemas.microsoft.com/office/word/2016/wordml/cid" xmlns:w16="http://schemas.microsoft.com/office/word/2018/wordml" xmlns:w16du="http://schemas.microsoft.com/office/word/2023/wordml/word16du" xmlns:w16sdtdh="http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash" xmlns:w16sdtfl="http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock" xmlns:w16se="http://schemas.microsoft.com/office/word/2015/wordml/symex" xmlns:wpg="http://schemas.microsoft.com/office/word/2010/wordprocessingGroup" xmlns:wpi="http://schemas.microsoft.com/office/word/2010/wordprocessingInk" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:wps="http://schemas.microsoft.com/office/word/2010/wordprocessingShape" mc:Ignorable="w14 w15 w16se w16cid w16 w16cex w16sdtdh w16sdtfl w16du wp14">
+  <w:body>
+    <w:p w14:paraId="0FCD3529" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading1"/>
+      </w:pPr>
+      <w:r>
+        <w:t>OJT HUB – Product Requirement Document (PRD)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4E7D13FA" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>1. Overview</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2F742C7F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>System Name: OJT Hub</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="16DBD357" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="0A4763DC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Purpose:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6FCEABB0" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">OJT Hub is a web-based platform designed to connect enterprises and students for internship (OJT) opportunities. </w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="669D64B0" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">The platform allows enterprises to submit internship requirements, students to browse available positions and upload their CVs to apply, </w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3F2CA78D" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>and the university to manage and monitor the entire internship process.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2F24B07A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="2D931382" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Target users:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7E603E3C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- University administrators</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4D408619" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Enterprises / Employers</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3F654220" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Students</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2AA6A5AF" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="562EFF2B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>The system acts as an internal internship marketplace specifically for OJT students.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="63FFF13B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>2. User Roles</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6CD651C0" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>The system includes three primary roles:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="750B3379" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="49C2AB8F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>1. Admin (University Staff)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4C3C5781" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Responsible for managing the system, companies, jobs, students, and internship cycles.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="41F5BF70" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="0BBE01C9" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>2. Employer (Company)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1357242F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Enterprises can create company profiles, submit internship job postings, and review student applications.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1113E057" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="42922519" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>3. Student</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7BA61276" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students can create profiles, upload CVs, browse internship opportunities, and apply to positions.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2D1F25AA" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>3. Semester Management (Core Requirement)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1EF4BAB5" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>The system must organize all data based on OJT semesters.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2DAB8454" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="28004470" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Defined semesters:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2D4E3FD3" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Spring Semester: January – April</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2DF351E7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Summer Semester: May – August</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6A99D2FF" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Fall Semester: September – December</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2A4076CD" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="061A5B1C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Key rules:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3C260356" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="195ABCA2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>1. Each semester has its own isolated dataset including:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="490343C8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Job postings</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1D4C1A96" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Companies participating in that semester</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0BA4B88C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Student applications</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="49489459" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Internship results</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="006FEABC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="608CDDF3" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>2. When Admin opens a semester, the entire system will operate within that semester context.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="172BA133" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="7FD3F25F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>3. Employers and Students can only:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="01062658" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - See job postings for the currently opened semester</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="63F9ACF2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Submit applications within the active semester</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7C6CBBD8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="726F4367" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>4. Previous semester data must NOT be visible to:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3179C306" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t xml:space="preserve">   - Students</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="273B99B8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Employers</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3484E7D5" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="69BEB4DC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>5. Only Admin users can:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="542D5DFF" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Access historical semester data</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6B7BE610" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Generate reports from previous semesters</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0B35D945" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t xml:space="preserve">   - Delete historical semester data if required</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2BDCDD72" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="53282CCA" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>6. At any given time only ONE semester can be active.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="474B1B12" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="275A6BA4" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Example workflow:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="52E02DD8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Admin activates &#x201C;Summer 2026&#x201D; semester → all companies post internships for Summer 2026 → students apply only to Summer 2026 jobs.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7D4BAB4E" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>4. Employer Features</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5AF7C87E" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Employer capabilities include:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6ED37F09" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="42BD6060" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Company Profile Management</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="76271020" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Company name</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="53A27FE1" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Industry</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1C10B614" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Website</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4825E0DA" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Company description</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="702FDEE3" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Company logo</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7786A68B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Address</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="03B01AE9" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Contact person</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="16050C3A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Contact email</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5AB2CDA8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="188895E7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Internship Job Posting</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4AEB79A9" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>Employers can create internship positions including:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="46A731D2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Job title</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="172F0E92" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Department</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="034EC33F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Job description</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7FA4F0F2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Required skills</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="75BC626F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Preferred skills</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="57192A18" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Number of interns required</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7B70B89A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Internship duration</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2E66DCA4" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Working location</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3B2B3A3F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Working mode (Onsite / Hybrid / Remote)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="04666559" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Allowance (optional)</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="674AAE5E" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Application deadline</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="37103E57" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="0534628E" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>All job postings must be approved by Admin before becoming visible to students.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="45B597FC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="62947370" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Application Management</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="741D882B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Employers can view student applications and update candidate status.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2BFDDCD2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="450D403A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Application status options:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2865C60A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- New</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="636B46B9" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Reviewed</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2584FFED" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Shortlisted</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7A5ADCF8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Interview</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0ADC06F0" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Accepted</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3602EDF2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Rejected</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="296F1EB4" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>5. Student Features</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="26F9A54D" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Student Profile Creation</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="52474081" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students must create profiles containing:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="12828449" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="34199BD1" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Personal Information</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="557B7CB6" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Full name</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7D6C3F82" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Student ID</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3CCD65EC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Major</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2ECBE6C7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Academic year</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5F61242D" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Email</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2CB5C1EB" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Phone</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="53DD199B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="642C22DA" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Professional Links</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0C41F358" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Portfolio</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="59212AE5" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- LinkedIn</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6877684F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- GitHub</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="47E985BA" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="64BC010B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Skills List</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1B80DFFC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Examples:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3A1D89FC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Programming</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1A434E4F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Data Analysis</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="231FE44C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Machine Learning</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="198608E9" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- UI/UX</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="46108931" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Marketing</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="036BFFA3" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Finance</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="613AB3BB" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="240DEA85" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>CV Upload</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="44EAC523" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Supported formats:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7D999ADD" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- PDF</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="08D7179C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- DOCX</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3EB170F2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="3846D360" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students may upload multiple CVs and select which CV to submit when applying.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1027CD17" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="61F39C35" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Job Search</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="59BC8793" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students can browse internship positions using filters:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="30AA08F1" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Industry</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0625C6AB" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Skill</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="72433BAD" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Location</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="18554679" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Company</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1A7D55B8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Work mode</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="554E2B71" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="32E55F59" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Job Application</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2487B63F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students apply to jobs by:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="05674B5C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Selecting a CV</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="66C2ABF0" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Writing optional cover letter</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="554AF3C6" w14:textId="410D7228" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Submitting application (only one job)</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="3776C7C0" w14:textId="6B5C3382" w:rsidR="00EA4A73" w:rsidRPr="00B519C4" w:rsidRDefault="00B519C4">
+      <w:pPr>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="EE0000"/>
+        </w:rPr>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:b/>
+          <w:bCs/>
+          <w:color w:val="EE0000"/>
+        </w:rPr>
+        <w:t>Student can be applying for other job when Application status is Rejected</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="62D9DBE7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students can track application status through &#x201C;My Applications&#x201D; dashboard.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5AD60DE0" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>6. Admin Features</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="60DF25DC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Admin users have full system control.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6BBC60CE" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="34DAB0A7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Semester Management</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="44B7CD36" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>- Create new semester</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5A486296" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Activate semester</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="25FB09C2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Close semester</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2AB21538" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="0CE4D299" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Company Management</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="416FF579" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Approve company accounts</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7F28FE24" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Edit company profiles</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="62AAAD74" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Disable companies if necessary</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="48CD1714" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="7EFB2F3B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Job Management</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="054FE9E4" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Approve job postings</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="65CC8241" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Close job postings</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="71ADDAD1" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Remove jobs</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="35B070A6" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="4CDE595C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Student Management</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0916FC16" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- View student profiles</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="51D18D6A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Export student data</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6F2B08E7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="61016740" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Reports and Analytics</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0DE2DA4B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Admin can generate reports including:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="52DD3321" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Total companies participating</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0AFF688F" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Total jobs posted</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="035AFB30" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Total applications</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="54630D9E" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Placement statistics</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="770E548A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="7BCE32C8" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Historical Data Access</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="307F1E37" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>Only Admin can:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="17B6EBB1" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- View previous semester data</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="5F7C9242" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Export historical reports</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="4903C737" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Permanently delete past semester data if required.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="30FE6FA2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>7. System Workflow</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2C0D6DD9" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Employer Flow:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1A3BE910" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Company registers → creates company profile → posts internship job → Admin approves → job becomes visible to students.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0768CC61" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="5A75563D" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Student Flow:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="627A5A6B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Student logs in → creates profile → uploads CV → browses jobs → applies → employer reviews application.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="0AEBA92B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="0DC5987D" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Selection Flow:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="707799EC" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Employer reviews applications → shortlists candidates → conducts interview → selects interns.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="41F062B1" w14:textId="2FCA23A5" w:rsidR="00EA4A73" w:rsidRDefault="00B519C4">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>8. Core Database Entities</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="3E06FC2A" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Users</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2D04A542" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Companies</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="2644B230" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Students</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3474B3C7" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Jobs</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="7C21B90C" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Applications</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="34C506CF" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Semesters</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="05A2FA03" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00EA4A73"/>
+    <w:p w14:paraId="585DEB27" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Each job and application record must reference a specific semester ID to ensure data separation between internship cycles.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="26131B80" w14:textId="7BA82513" w:rsidR="00EA4A73" w:rsidRDefault="00B519C4">
+      <w:pPr>
+        <w:pStyle w:val="Heading2"/>
+      </w:pPr>
+      <w:r>
+        <w:t>9. Future Enhancements</w:t>
+      </w:r>
+      
+    </w:p>
+    <w:p w14:paraId="4612B94B" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>Possible future features:</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="575B4A23" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:lastRenderedPageBreak/>
+        <w:t>- AI job recommendation</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="6437FD06" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- CV parsing and skill extraction</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="52F2C6FD" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Automatic skill-job matching</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="46C8C2C2" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Interview scheduling system</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="1EE46711" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Integration with university student portal</w:t>
+      </w:r>
+    </w:p>
+    <w:p w14:paraId="3B52C1CE" w14:textId="77777777" w:rsidR="00EA4A73" w:rsidRDefault="00000000">
+      <w:r>
+        <w:t>- Internship evaluation and grading system</w:t>
+      </w:r>
+    </w:p>
+    <w:sectPr w:rsidR="00EA4A73" w:rsidSect="00034616">
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1800" w:bottom="1440" w:left="1800" w:header="720" w:footer="720" w:gutter="0"/>
+      <w:cols w:space="720"/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

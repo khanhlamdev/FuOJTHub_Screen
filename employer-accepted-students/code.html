@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OJT Hub - Sinh viên đã nhận</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#265100",
+                        "on-primary-container": "#541f00",
+                        "on-tertiary-fixed": "#0b2000",
+                        "on-surface": "#1a1a2e",
+                        "surface": "#fcf8ff",
+                        "on-background": "#1a1a2e",
+                        "secondary-fixed-dim": "#9dcaff",
+                        "outline-variant": "#e0c0b2",
+                        "primary-fixed-dim": "#ffb693",
+                        "tertiary": "#346b00",
+                        "primary-fixed": "#ffdbcb",
+                        "primary": "#a04100",
+                        "secondary-fixed": "#d1e4ff",
+                        "on-surface-variant": "#584237",
+                        "surface-container-highest": "#e2e0fc",
+                        "tertiary-fixed": "#acf771",
+                        "background": "#fcf8ff",
+                        "on-primary-fixed-variant": "#7a3000",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-container": "#63a82c",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "inverse-surface": "#2f2e43",
+                        "surface-bright": "#fcf8ff",
+                        "secondary-container": "#62b0fe",
+                        "secondary": "#0062a2",
+                        "on-secondary-fixed-variant": "#00497c",
+                        "on-tertiary-container": "#183600",
+                        "on-primary-fixed": "#341000",
+                        "on-secondary-fixed": "#001d35",
+                        "surface-tint": "#a04100",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#f2efff",
+                        "surface-container-low": "#f5f2ff",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#91da59",
+                        "surface-variant": "#e2e0fc",
+                        "surface-container": "#efecff",
+                        "surface-dim": "#dad7f3",
+                        "outline": "#8c7166",
+                        "inverse-primary": "#ffb693",
+                        "surface-container-high": "#e8e5ff",
+                        "primary-container": "#f37021",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-container": "#004270"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "64px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "32px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Hanken Grotesk"],
+                        "headline-sm": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "label-md": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface flex min-h-screen">
+<!-- SideNavBar -->
+<nav class="bg-surface-container dark:bg-surface-container-highest h-screen w-64 fixed left-0 top-0 z-40 shadow-lg bg-gradient-to-b from-surface-container to-surface-container-low flex flex-col py-base hidden md:flex">
+<div class="px-6 py-6 mb-2">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center text-on-primary font-headline-sm text-headline-sm font-black">
+                    O
+                </div>
+<div>
+<h1 class="font-headline-sm text-headline-sm font-black text-primary">OJT Hub</h1>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Kỳ đang mở: Summer 2026</p>
+</div>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto mt-4 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">dashboard</span>
+                Tổng quan
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">business</span>
+                Hồ sơ công ty
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">event_available</span>
+                Tham gia kỳ OJT
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">assignment_ind</span>
+                Quản lý quota
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">add_circle</span>
+                Tạo vị trí OJT
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">list_alt</span>
+                Vị trí đã đăng
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">groups</span>
+                Hồ sơ ứng viên
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">calendar_month</span>
+                Lịch phỏng vấn
+            </a>
+<!-- Active State -->
+<a class="flex items-center gap-3 px-4 py-3 text-primary bg-primary-fixed-dim/20 border-l-4 border-primary scale-[0.98] transition-transform duration-150 font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">how_to_reg</span>
+                Sinh viên đã nhận
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">star_rate</span>
+                Đánh giá sinh viên
+            </a>
+</div>
+<div class="px-4 py-4 mt-auto">
+<button class="w-full py-3 px-4 bg-primary text-on-primary rounded-lg font-label-md text-label-md font-semibold hover:scale-105 transition-transform shadow-md">
+                Nâng cấp tài khoản
+            </button>
+</div>
+<div class="border-t border-outline-variant/20 pt-2">
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">settings</span>
+                Cài đặt
+            </a>
+<a class="flex items-center gap-3 px-4 py-3 text-on-surface-variant hover:bg-primary/5 hover:text-primary transition-all font-label-md text-label-md" href="#">
+<span class="material-symbols-outlined text-xl">logout</span>
+                Đăng xuất
+            </a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<div class="flex-1 md:ml-64 flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-md full-width top-0 sticky z-30 border-b border-outline-variant/30 shadow-sm flex justify-between items-center w-full px-margin-desktop h-16">
+<div class="flex items-center gap-4">
+<div class="relative hidden md:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+<input class="pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-full focus:ring-2 focus:ring-primary w-64 text-body-sm font-body-sm" placeholder="Tìm kiếm sinh viên..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-4 text-primary dark:text-primary-fixed-dim">
+<button class="hover:bg-primary/10 hover:text-primary transition-colors duration-200 p-2 rounded-full flex items-center justify-center relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="hover:bg-primary/10 hover:text-primary transition-colors duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+<div class="flex items-center gap-3 border-l border-outline-variant/30 pl-6">
+<span class="font-label-md text-label-md text-on-surface-variant hidden lg:block">Doanh nghiệp</span>
+<img alt="User Profile Avatar" class="w-8 h-8 rounded-full border border-outline-variant" data-alt="A small circular avatar image showing a professional business portrait of a person in a corporate setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDabc_h-mRWup2PWw3iaojbqsBziagvh5roYRYXzy-6aTh3oCQz7qYw5c97HdXTcCusP72TVeDIhl4H3xFlPDrPd3khuFHQFrUjDx_wh24G9HqGIrXQ-shkZLsMQNauqxyg8nJQcDYROHfXoJC9rwzrlvxUZgic9vqWduY9KdBkj6hnvMvs5zmLVqMyrM0JAqo8ybrjTRQr4jYSXp_AR8rBj71PAJZceZyaBIu71MkpleXCgUump4PrNAoOSZFN174OGS1WjZbOgbY"/>
+</div>
+</div>
+</header>
+<!-- Page Content -->
+<main class="flex-1 p-margin-mobile md:p-margin-desktop space-y-8 max-w-container-max mx-auto w-full">
+<!-- Page Header & Actions -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+<div>
+<h2 class="font-display-lg text-display-lg text-on-surface">Sinh viên đã nhận</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-1">Quản lý danh sách sinh viên OJT thuộc doanh nghiệp của bạn.</p>
+</div>
+<button class="flex items-center gap-2 bg-secondary text-on-secondary px-6 py-3 rounded-lg font-label-md text-label-md hover:bg-secondary/90 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[20px]">download</span>
+                    Xuất danh sách
+                </button>
+</div>
+<!-- Stats Widgets (Bento / Glassmorphism) -->
+<div class="grid grid-cols-2 lg:grid-cols-5 gap-gutter">
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-6 shadow-sm border border-outline-variant/30 flex flex-col justify-center relative overflow-hidden group hover:border-primary/30 transition-colors">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-primary/5 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">Tổng sinh viên đã nhận</span>
+<span class="font-display-lg text-display-lg text-primary">20</span>
+</div>
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-6 shadow-sm border border-outline-variant/30 flex flex-col justify-center relative overflow-hidden group hover:border-tertiary/30 transition-colors">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-tertiary/5 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">Đã xác nhận tham gia</span>
+<span class="font-display-lg text-display-lg text-tertiary">18</span>
+</div>
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-6 shadow-sm border border-outline-variant/30 flex flex-col justify-center relative overflow-hidden group hover:border-error/30 transition-colors">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-error/5 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">Chờ xác nhận</span>
+<span class="font-display-lg text-display-lg text-error">2</span>
+</div>
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-6 shadow-sm border border-outline-variant/30 flex flex-col justify-center relative overflow-hidden group hover:border-secondary/30 transition-colors">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-secondary/5 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">Đang OJT</span>
+<span class="font-display-lg text-display-lg text-secondary">12</span>
+</div>
+<div class="bg-surface/80 backdrop-blur-md rounded-2xl p-6 shadow-sm border border-outline-variant/30 flex flex-col justify-center relative overflow-hidden group hover:border-primary-container/30 transition-colors">
+<div class="absolute -right-4 -top-4 w-16 h-16 bg-primary-container/5 rounded-full group-hover:scale-150 transition-transform duration-500"></div>
+<span class="font-label-md text-label-md text-on-surface-variant mb-1">Cần theo dõi</span>
+<span class="font-display-lg text-display-lg text-primary-container">3</span>
+</div>
+</div>
+<!-- Main Content Layout Split -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+<!-- Table Section (8 cols) -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Filters -->
+<div class="bg-surface rounded-2xl p-6 shadow-sm border border-outline-variant/30 flex flex-col md:flex-row gap-4 items-center">
+<span class="material-symbols-outlined text-on-surface-variant">filter_list</span>
+<select class="flex-1 bg-surface-container-low border-none rounded-lg px-4 py-2.5 text-body-md font-body-md text-on-surface focus:ring-2 focus:ring-primary focus:bg-surface">
+<option value="">Tất cả vị trí</option>
+<option value="java">Java Backend</option>
+<option value="ai">AI Engineer</option>
+</select>
+<select class="flex-1 bg-surface-container-low border-none rounded-lg px-4 py-2.5 text-body-md font-body-md text-on-surface focus:ring-2 focus:ring-primary focus:bg-surface">
+<option value="">Tất cả ngành</option>
+<option value="se">Software Engineering</option>
+<option value="ai">Artificial Intelligence</option>
+</select>
+<select class="flex-1 bg-surface-container-low border-none rounded-lg px-4 py-2.5 text-body-md font-body-md text-on-surface focus:ring-2 focus:ring-primary focus:bg-surface">
+<option value="">Tất cả Mentor</option>
+<option value="1">Nguyễn Văn Mentor</option>
+<option value="2">Lê Văn Mentor</option>
+</select>
+<select class="flex-1 bg-surface-container-low border-none rounded-lg px-4 py-2.5 text-body-md font-body-md text-on-surface focus:ring-2 focus:ring-primary focus:bg-surface">
+<option value="">Tất cả trạng thái</option>
+<option value="confirmed">Đã xác nhận</option>
+<option value="active">Đang OJT</option>
+<option value="pending">Chờ xác nhận</option>
+</select>
+</div>
+<!-- Data Table -->
+<div class="bg-surface rounded-2xl shadow-sm border border-outline-variant/30 overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead class="bg-surface-container-low">
+<tr>
+<th class="py-4 px-6 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Sinh viên</th>
+<th class="py-4 px-6 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Vị trí &amp; Ngành</th>
+<th class="py-4 px-6 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Mentor</th>
+<th class="py-4 px-6 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Thời gian</th>
+<th class="py-4 px-6 font-label-md text-label-md text-on-surface-variant whitespace-nowrap">Trạng thái</th>
+<th class="py-4 px-6 font-label-md text-label-md text-on-surface-variant text-right whitespace-nowrap">Hành động</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-lowest transition-colors group">
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-headline-sm">NA</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Nguyễn Minh Anh</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">SE170001</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-6">
+<p class="font-body-md text-body-md text-on-surface">Java Backend</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">SE</p>
+</td>
+<td class="py-4 px-6">
+<div class="flex items-center gap-2">
+<img alt="Mentor avatar" class="w-6 h-6 rounded-full" data-alt="A small circular avatar of a professional mentor in a tech company setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdrYz-jCs5dD1ZKv3tt5-Xvc6NHYiLGgY45mB0bUIITlCP2F4Rge1T23UPODELYTn9HVbXv8y4ovEc1cBQq7pey0dkCPJu9QWS1xnY6VqZ9RVM7y_E8TFX3OTPE1beqAKynbhc-PU4xIqaVHj8KXzHgcQppJmZJGLJ5L5OTpIos4tM-l5TJO-ix33H5mlwiDtmHdb0cpnPdISkQG5BNRMV-bMYP4Xxy6NQN17NCcvO74G1zDoFi_RVx08Kdk8JrvfMj2ydBCcKp9g"/>
+<span class="font-body-sm text-body-sm text-on-surface">Nguyễn Văn Mentor</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<p class="font-body-sm text-body-sm text-on-surface">01/06/2026</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">- 31/08/2026</p>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary/10 text-tertiary font-label-sm text-label-sm">
+                                                Đã xác nhận
+                                            </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-2">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-lowest transition-colors group border-l-4 border-transparent hover:border-primary">
+<td class="py-4 px-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary font-headline-sm">TH</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Trần Quốc Huy</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">SE170003</p>
+</div>
+</div>
+</td>
+<td class="py-4 px-6">
+<p class="font-body-md text-body-md text-on-surface">AI Engineer</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">AI</p>
+</td>
+<td class="py-4 px-6">
+<div class="flex items-center gap-2">
+<img alt="Mentor avatar" class="w-6 h-6 rounded-full" data-alt="A small circular avatar of a professional AI mentor in a high-tech corporate office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIagoKkoRK1_Pifbw6jGW9nuc470TImtsNTprOddTbJ8XENkOcrKpJcYFU5nyzE4Mnr-4GDEKfmalxglO8RS5FgYuBlP1_nfRdupL-eUU6FZpZi2s-E_Ss4zOksVfsO4rH96a_T-E25jkHeT8-WDO0bvmoT246gjAMDeTLBAsUgRMWeqdkEiawwtUfJ_30vn04n0sk5CQatuZ7wc71DOFFNUFgqxMjyxDOJyAv4xBO-VqOn6vuKE0aBAYldWWtNTMLyG4tl_7pvFE"/>
+<span class="font-body-sm text-body-sm text-on-surface">Lê Văn Mentor</span>
+</div>
+</td>
+<td class="py-4 px-6">
+<p class="font-body-sm text-body-sm text-on-surface">01/06/2026</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">- 31/08/2026</p>
+</td>
+<td class="py-4 px-6">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm">
+                                                Đang OJT
+                                            </span>
+</td>
+<td class="py-4 px-6 text-right">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-2">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination Pagination placeholder -->
+<div class="bg-surface-container-lowest px-6 py-4 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Hiển thị 1-2 trên 20 sinh viên</span>
+<div class="flex items-center gap-2">
+<button class="p-1 rounded bg-surface-container text-on-surface-variant disabled:opacity-50" disabled=""><span class="material-symbols-outlined text-[20px]">chevron_left</span></button>
+<button class="p-1 rounded bg-surface-container text-on-surface hover:bg-surface-container-high"><span class="material-symbols-outlined text-[20px]">chevron_right</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Tracking Section (4 cols) -->
+<div class="lg:col-span-4 space-y-6">
+<div class="bg-surface rounded-2xl p-6 shadow-sm border border-outline-variant/30 sticky top-24">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-10 h-10 rounded-lg bg-error-container text-on-error-container flex items-center justify-center">
+<span class="material-symbols-outlined">track_changes</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface">Theo dõi nhanh</h3>
+</div>
+<div class="space-y-4">
+<!-- Alert Item -->
+<div class="flex items-start justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-error mt-0.5 text-[20px]">pending_actions</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Sinh viên chưa xác nhận</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Cần nhắc nhở phản hồi</p>
+</div>
+</div>
+<span class="bg-error text-on-error px-2 py-0.5 rounded-full font-label-sm text-label-sm shadow-sm">2</span>
+</div>
+<!-- Alert Item -->
+<div class="flex items-start justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-primary mt-0.5 text-[20px]">person_alert</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Sinh viên cần mentor</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Chưa được phân bổ</p>
+</div>
+</div>
+<span class="bg-primary/10 text-primary px-2 py-0.5 rounded-full font-label-sm text-label-sm">1</span>
+</div>
+<!-- Alert Item -->
+<div class="flex items-start justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5 text-[20px]">description</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Chưa nộp báo cáo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Báo cáo tuần 2</p>
+</div>
+</div>
+<span class="bg-secondary/10 text-secondary px-2 py-0.5 rounded-full font-label-sm text-label-sm">4</span>
+</div>
+<!-- Alert Item -->
+<div class="flex items-start justify-between p-4 rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-tertiary-container mt-0.5 text-[20px]">assignment_turned_in</span>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Sinh viên cần đánh giá</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Đánh giá giữa kỳ</p>
+</div>
+</div>
+<span class="bg-tertiary/10 text-tertiary px-2 py-0.5 rounded-full font-label-sm text-label-sm">12</span>
+</div>
+</div>
+<button class="w-full mt-6 py-2.5 bg-surface-container text-primary font-label-md text-label-md rounded-lg hover:bg-surface-container-high transition-colors">
+                            Xem tất cả cảnh báo
+                        </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>

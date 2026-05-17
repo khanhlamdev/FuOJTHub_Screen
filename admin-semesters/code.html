@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Quản lý học kỳ OJT - OJT Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#346b00",
+                      "surface-container-highest": "#e2e0fc",
+                      "surface-container": "#efecff",
+                      "on-secondary-container": "#004270",
+                      "secondary-container": "#62b0fe",
+                      "primary-container": "#f37021",
+                      "on-tertiary-fixed": "#0b2000",
+                      "outline-variant": "#e0c0b2",
+                      "primary": "#a04100",
+                      "on-tertiary-container": "#183600",
+                      "surface-variant": "#e2e0fc",
+                      "surface-dim": "#dad7f3",
+                      "on-error": "#ffffff",
+                      "inverse-primary": "#ffb693",
+                      "on-surface-variant": "#584237",
+                      "on-background": "#1a1a2e",
+                      "background": "#fcf8ff",
+                      "inverse-surface": "#2f2e43",
+                      "secondary-fixed": "#d1e4ff",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#a04100",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#265100",
+                      "error": "#ba1a1a",
+                      "tertiary-fixed-dim": "#91da59",
+                      "tertiary-fixed": "#acf771",
+                      "on-primary-fixed": "#341000",
+                      "outline": "#8c7166",
+                      "surface-container-low": "#f5f2ff",
+                      "on-primary": "#ffffff",
+                      "inverse-on-surface": "#f2efff",
+                      "on-secondary-fixed-variant": "#00497c",
+                      "secondary-fixed-dim": "#9dcaff",
+                      "on-tertiary": "#ffffff",
+                      "on-primary-container": "#541f00",
+                      "primary-fixed-dim": "#ffb693",
+                      "surface-bright": "#fcf8ff",
+                      "on-surface": "#1a1a2e",
+                      "primary-fixed": "#ffdbcb",
+                      "on-primary-fixed-variant": "#7a3000",
+                      "secondary": "#0062a2",
+                      "surface": "#fcf8ff",
+                      "surface-container-high": "#e8e5ff",
+                      "on-secondary": "#ffffff",
+                      "tertiary-container": "#63a82c",
+                      "on-secondary-fixed": "#001d35"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px",
+                      "2xl": "1rem",
+                      "3xl": "1.5rem"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "section-gap": "64px",
+                      "margin-desktop": "32px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "headline-sm": [
+                              "Hanken Grotesk", "sans-serif"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk", "sans-serif"
+                      ],
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk", "sans-serif"
+                      ],
+                      "body-lg": [
+                              "Inter", "sans-serif"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk", "sans-serif"
+                      ],
+                      "label-md": [
+                              "Inter", "sans-serif"
+                      ],
+                      "body-sm": [
+                              "Inter", "sans-serif"
+                      ],
+                      "label-sm": [
+                              "Inter", "sans-serif"
+                      ],
+                      "body-md": [
+                              "Inter", "sans-serif"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk", "sans-serif"
+                      ]
+              },
+              "fontSize": {
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen font-body-md text-body-md overflow-hidden relative">
+<!-- Desktop Sidebar -->
+<nav class="hidden md:flex flex-col h-full py-6 bg-secondary dark:bg-on-secondary-fixed shadow-lg shadow-on-background/5 shadow-xl h-screen w-64 fixed left-0 top-0 z-50">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-white flex items-center justify-center overflow-hidden">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">domain</span>
+</div>
+<div>
+<h1 class="font-headline-sm text-headline-sm font-black text-white">FPT UNIVERSITY</h1>
+<p class="font-label-md text-label-md text-white/70">Hệ thống OJT Hub</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto overflow-x-hidden space-y-1 mt-4">
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-label-md text-label-md">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 bg-white/10 text-primary-fixed-dim border-l-4 border-primary-container hover:bg-white/10 transition-all duration-300 Active: translate-x-1 duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="font-label-md text-label-md">Quản lý học kỳ</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">file_upload</span>
+<span class="font-label-md text-label-md">Import sinh viên</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-label-md text-label-md">Danh sách sinh viên OJT</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">rule</span>
+<span class="font-label-md text-label-md">Quy tắc phân ngành</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">corporate_fare</span>
+<span class="font-label-md text-label-md">Doanh nghiệp đối tác</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">verified</span>
+<span class="font-label-md text-label-md">Duyệt doanh nghiệp</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">task_alt</span>
+<span class="font-label-md text-label-md">Duyệt quota</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">work_outline</span>
+<span class="font-label-md text-label-md">Duyệt vị trí OJT</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">timer</span>
+<span class="font-label-md text-label-md">Thời gian đăng ký</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">track_changes</span>
+<span class="font-label-md text-label-md">Theo dõi đăng ký</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">join_inner</span>
+<span class="font-label-md text-label-md">Matching placement</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">visibility</span>
+<span class="font-label-md text-label-md">Theo dõi phỏng vấn / OJT</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/70 hover:text-white hover:bg-white/5 hover:bg-white/10 transition-all duration-300" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="font-label-md text-label-md">Báo cáo &amp; lịch sử</span>
+</a>
+</div>
+<div class="px-4 mt-auto">
+<button class="w-full flex justify-center items-center gap-2 py-3 bg-white/10 hover:bg-white/20 text-white rounded-lg transition-colors font-label-md text-label-md">
+<span class="material-symbols-outlined">help</span>
+                Support Center
+            </button>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="md:ml-64 flex flex-col h-screen overflow-hidden">
+<!-- Top App Bar -->
+<header class="flex justify-between items-center w-full px-margin-desktop h-16 bg-surface/80 backdrop-blur-xl dark:bg-inverse-surface/80 docked full-width top-0 sticky z-40 shadow-sm border-b border-outline-variant/30 backdrop-blur-md">
+<div class="flex items-center gap-6">
+<span class="font-headline-md text-headline-md font-extrabold text-primary dark:text-primary-fixed">OJT Hub</span>
+<nav class="hidden md:flex gap-6">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-md text-label-md hover:bg-primary-container/10 transition-colors duration-200 Active: scale-95 transition-transform" href="#">Kỳ: Summer 2026</a>
+<a class="text-on-surface-variant dark:text-surface-variant font-label-md text-label-md hover:bg-primary-container/10 transition-colors duration-200" href="#">Phòng QHDN</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface hover:bg-primary-container/10 rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-on-surface hover:bg-primary-container/10 rounded-full transition-colors duration-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-md text-label-md font-bold cursor-pointer">
+                    A
+                </div>
+</div>
+</header>
+<!-- Scrollable Content -->
+<div class="flex-1 overflow-y-auto p-margin-mobile md:p-margin-desktop space-y-gutter relative z-0">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row md:justify-between md:items-end gap-4">
+<div>
+<nav aria-label="Breadcrumb" class="flex text-on-surface-variant font-label-sm text-label-sm mb-2">
+<ol class="inline-flex items-center space-x-1 md:space-x-2">
+<li class="inline-flex items-center">
+<a class="hover:text-primary transition-colors" href="#">Admin</a>
+</li>
+<li>
+<div class="flex items-center">
+<span class="material-symbols-outlined text-sm mx-1">chevron_right</span>
+<span class="text-on-surface">Quản lý học kỳ</span>
+</div>
+</li>
+</ol>
+</nav>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background">Quản lý học kỳ OJT</h2>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white font-label-md text-label-md px-6 py-3 rounded-lg shadow-[0_4px_20px_rgba(26,26,46,0.05)] hover:scale-[1.02] transition-all duration-200 flex items-center gap-2">
+<span class="material-symbols-outlined">add</span>
+                    Tạo kỳ OJT mới
+                </button>
+</div>
+<!-- Info Banner -->
+<div class="bg-surface-container border border-primary-container/20 rounded-2xl p-4 flex items-start gap-4 shadow-[0_4px_20px_rgba(26,26,46,0.05)]">
+<div class="bg-primary-container/10 p-2 rounded-full text-primary-container shrink-0">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">info</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Lưu ý quan trọng</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Tại một thời điểm chỉ có một kỳ OJT được kích hoạt. Sinh viên và doanh nghiệp chỉ nhìn thấy dữ liệu của kỳ đang mở.</p>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Stat Card 1 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] border-l-4 border-tertiary-container relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 text-surface-container w-24 h-24 rounded-full flex items-center justify-center opacity-50 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-6xl">event_available</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-2">Kỳ đang mở</p>
+<p class="font-display-lg text-display-lg text-on-surface">Summer 2026</p>
+</div>
+<!-- Stat Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 text-surface-container w-24 h-24 rounded-full flex items-center justify-center opacity-50 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-6xl">format_list_bulleted</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-2">Tổng kỳ đã tạo</p>
+<p class="font-display-lg text-display-lg text-secondary">8</p>
+</div>
+<!-- Stat Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 text-surface-container w-24 h-24 rounded-full flex items-center justify-center opacity-50 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-6xl">history</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-2">Kỳ đã đóng</p>
+<p class="font-display-lg text-display-lg text-on-surface-variant">6</p>
+</div>
+<!-- Stat Card 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 shadow-[0_4px_20px_rgba(26,26,46,0.05)] relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 text-surface-container w-24 h-24 rounded-full flex items-center justify-center opacity-50 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-6xl">edit_document</span>
+</div>
+<p class="font-label-md text-label-md text-on-surface-variant mb-2">Kỳ bản nháp</p>
+<p class="font-display-lg text-display-lg text-primary-container">1</p>
+</div>
+</div>
+<!-- Table Section -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-[0_4px_20px_rgba(26,26,46,0.05)] overflow-hidden">
+<div class="p-6 border-b border-surface-container-highest flex justify-between items-center bg-surface/50 backdrop-blur-sm">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Danh sách học kỳ</h3>
+<div class="flex gap-2">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-surface-container-highest">
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Tên kỳ</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Loại kỳ</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Năm</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Thời gian</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Số SV</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Số DN</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant">Trạng thái</th>
+<th class="p-4 font-label-md text-label-md text-on-surface-variant text-right">Hành động</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-highest">
+<!-- Row 1 -->
+<tr class="hover:bg-surface-container-lowest transition-colors group">
+<td class="p-4 font-headline-sm text-headline-sm text-on-surface">Summer 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">Summer</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">2026</td>
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface">01/05/2026 - 31/08/2026</span>
+</div>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">520</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">42</td>
+<td class="p-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary-container/10 text-tertiary font-label-sm text-label-sm border border-tertiary-container/20">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mr-1.5"></span>
+                                        Đang mở
+                                    </span>
+</td>
+<td class="p-4 text-right">
+<button class="text-secondary hover:bg-secondary-container/20 p-2 rounded-lg transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface-container-lowest transition-colors group">
+<td class="p-4 font-headline-sm text-headline-sm text-on-surface">Spring 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">Spring</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">2026</td>
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface">01/01/2026 - 30/04/2026</span>
+</div>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">480</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">35</td>
+<td class="p-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-on-surface-variant/10 text-on-surface-variant font-label-sm text-label-sm border border-on-surface-variant/20">
+<span class="w-1.5 h-1.5 rounded-full bg-on-surface-variant mr-1.5"></span>
+                                        Đã đóng
+                                    </span>
+</td>
+<td class="p-4 text-right">
+<button class="text-secondary hover:bg-secondary-container/20 p-2 rounded-lg transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface-container-lowest transition-colors group">
+<td class="p-4 font-headline-sm text-headline-sm text-on-surface">Fall 2026</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">Fall</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">2026</td>
+<td class="p-4">
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface">01/09/2026 - 31/12/2026</span>
+</div>
+</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">0</td>
+<td class="p-4 font-body-md text-body-md text-on-surface-variant">0</td>
+<td class="p-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full bg-primary-container/10 text-primary-container font-label-sm text-label-sm border border-primary-container/20">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-container mr-1.5"></span>
+                                        Bản nháp
+                                    </span>
+</td>
+<td class="p-4 text-right">
+<button class="text-secondary hover:bg-secondary-container/20 p-2 rounded-lg transition-colors opacity-0 group-hover:opacity-100 focus:opacity-100">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="h-24"></div> <!-- Bottom padding -->
+</div>
+</main>
+<!-- Modal Overlay (Active for demonstration) -->
+<div class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-on-background/40 backdrop-blur-sm">
+<!-- Modal Content -->
+<div class="bg-surface-container-lowest rounded-3xl shadow-2xl w-full max-w-2xl overflow-hidden flex flex-col max-h-[921px]">
+<!-- Modal Header -->
+<div class="px-6 py-4 border-b border-surface-container-highest flex justify-between items-center bg-surface-container-lowest z-10">
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface">Tạo kỳ OJT mới</h2>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Modal Body -->
+<div class="p-6 overflow-y-auto flex-1 space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Tên kỳ -->
+<div class="space-y-2 md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface">Tên kỳ</label>
+<input class="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-secondary focus:bg-surface-container-lowest rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface transition-all placeholder:text-on-surface-variant/50 shadow-inner" placeholder="Nhập tên kỳ OJT..." type="text" value="Summer 2027"/>
+</div>
+<!-- Loại kỳ -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface">Loại kỳ</label>
+<div class="relative">
+<select class="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-secondary focus:bg-surface-container-lowest rounded-lg pl-4 pr-10 py-3 font-body-md text-body-md text-on-surface appearance-none transition-all shadow-inner">
+<option>Summer</option>
+<option>Spring</option>
+<option>Fall</option>
+</select>
+<div class="absolute inset-y-0 right-0 flex items-center px-3 pointer-events-none text-on-surface-variant">
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Năm -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface">Năm</label>
+<input class="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-secondary focus:bg-surface-container-lowest rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface transition-all shadow-inner" type="number" value="2027"/>
+</div>
+<!-- Ngày bắt đầu -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface">Ngày bắt đầu</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-secondary focus:bg-surface-container-lowest rounded-lg pl-4 pr-10 py-3 font-body-md text-body-md text-on-surface transition-all shadow-inner custom-date-input" type="date"/>
+</div>
+</div>
+<!-- Ngày kết thúc -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-on-surface">Ngày kết thúc</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-secondary focus:bg-surface-container-lowest rounded-lg pl-4 pr-10 py-3 font-body-md text-body-md text-on-surface transition-all shadow-inner custom-date-input" type="date"/>
+</div>
+</div>
+<!-- Ghi chú -->
+<div class="space-y-2 md:col-span-2">
+<label class="block font-label-md text-label-md text-on-surface">Ghi chú</label>
+<textarea class="w-full bg-surface-container-low border-0 focus:ring-2 focus:ring-secondary focus:bg-surface-container-lowest rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface transition-all resize-none shadow-inner" placeholder="Thêm ghi chú cho kỳ OJT này..." rows="3"></textarea>
+</div>
+</div>
+</div>
+<!-- Modal Footer -->
+<div class="px-6 py-4 border-t border-surface-container-highest bg-surface-container-lowest flex justify-end gap-3 z-10">
+<button class="px-6 py-2.5 rounded-lg font-label-md text-label-md text-secondary hover:bg-secondary/10 transition-colors">
+                    Hủy bỏ
+                </button>
+<button class="px-6 py-2.5 rounded-lg font-label-md text-label-md bg-primary text-white hover:bg-primary/90 hover:scale-[1.02] shadow-[0_4px_20px_rgba(26,26,46,0.05)] transition-all">
+                    Lưu bản nháp
+                </button>
+</div>
+</div>
+</div>
+<!-- Custom styles for date inputs to look clean -->
+<style>
+        input[type="date"]::-webkit-calendar-picker-indicator {
+            background: transparent;
+            bottom: 0;
+            color: transparent;
+            cursor: pointer;
+            height: auto;
+            left: 0;
+            position: absolute;
+            right: 0;
+            top: 0;
+            width: auto;
+        }
+    </style>
+</body></html>

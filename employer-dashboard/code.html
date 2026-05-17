@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>OJT Hub - Tổng quan Doanh nghiệp</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#fcf8ff",
+                      "on-primary": "#ffffff",
+                      "surface-container": "#efecff",
+                      "inverse-surface": "#2f2e43",
+                      "on-tertiary-fixed": "#0b2000",
+                      "surface-tint": "#a04100",
+                      "inverse-primary": "#ffb693",
+                      "on-secondary-fixed": "#001d35",
+                      "primary-container": "#f37021",
+                      "on-secondary-fixed-variant": "#00497c",
+                      "on-error": "#ffffff",
+                      "tertiary-fixed-dim": "#91da59",
+                      "error": "#ba1a1a",
+                      "surface-dim": "#dad7f3",
+                      "primary": "#a04100",
+                      "on-error-container": "#93000a",
+                      "inverse-on-surface": "#f2efff",
+                      "on-tertiary-container": "#183600",
+                      "surface-container-low": "#f5f2ff",
+                      "secondary": "#0062a2",
+                      "tertiary-fixed": "#acf771",
+                      "surface": "#fcf8ff",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-high": "#e8e5ff",
+                      "secondary-container": "#62b0fe",
+                      "on-secondary": "#ffffff",
+                      "on-primary-container": "#541f00",
+                      "on-background": "#1a1a2e",
+                      "surface-container-lowest": "#ffffff",
+                      "outline-variant": "#e0c0b2",
+                      "error-container": "#ffdad6",
+                      "tertiary": "#346b00",
+                      "surface-bright": "#fcf8ff",
+                      "secondary-fixed-dim": "#9dcaff",
+                      "secondary-fixed": "#d1e4ff",
+                      "on-primary-fixed-variant": "#7a3000",
+                      "primary-fixed-dim": "#ffb693",
+                      "tertiary-container": "#63a82c",
+                      "primary-fixed": "#ffdbcb",
+                      "outline": "#8c7166",
+                      "on-tertiary-fixed-variant": "#265100",
+                      "on-secondary-container": "#004270",
+                      "surface-variant": "#e2e0fc",
+                      "surface-container-highest": "#e2e0fc",
+                      "on-surface-variant": "#584237",
+                      "on-primary-fixed": "#341000",
+                      "on-surface": "#1a1a2e"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "section-gap": "64px",
+                      "container-max": "1280px",
+                      "gutter": "24px",
+                      "margin-desktop": "32px",
+                      "margin-mobile": "16px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "headline-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "display-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-md": [
+                              "Inter"
+                      ],
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-sm": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style data-stitch-cursor=""></style><style data-stitch-scroll-lock=""></style></head>
+<body class="bg-background text-on-background antialiased flex font-['Hanken_Grotesk']">
+<!-- SideNavBar -->
+<nav aria-label="Sidebar" class="hidden md:flex flex-col h-screen fixed left-0 top-0 z-40 bg-gradient-to-b from-[#f37021] to-[#d35400] shadow-xl w-[260px]">
+<div class="flex items-center gap-3 px-6 py-8">
+<div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center text-[#f37021] font-bold overflow-hidden shadow-sm">
+<img alt="Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxDxfmCEs66Uf2f6jleAKcbKDvIP3RTIHuR3odv3bREo5fJ3LD5T6Qe09jUYG7PJl2y4GyRkWk8eMklpuxGzvc8A00QjuXAYkyy0CAk2sau45KHmCuzbmNVWHCFHEWYagQY9cgdK55psvTB2-b9ySeiPneIWaPlB-cmBJ3fuRnIWovUnStGCV-xO3XVXMxPKco2ibn5jJCBF6uhl3_pyoRf110qqjhO_FpB8V4MrNFacDFk2Q41NLo8kb031FLfK5QknVl2bhTOrs"/>
+</div>
+<div>
+<h1 class="text-xl font-bold text-white leading-tight">OJT Hub</h1>
+<p class="text-[10px] text-white/80 uppercase tracking-wider">Employer Portal</p>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto px-3 space-y-1">
+<a class="flex items-center gap-3 px-4 py-3 bg-white/20 border-l-4 border-white text-white font-semibold rounded-r-lg transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="text-sm">Tổng quan</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">business</span>
+<span class="">Hồ sơ công ty</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">event_available</span>
+<span class="">Tham gia kỳ OJT</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">account_balance_wallet</span>
+<span class="">Quản lý quota</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">add_circle</span>
+<span class="">Tạo vị trí OJT</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">list_alt</span>
+<span class="">Vị trí đã đăng</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">groups</span>
+<span class="">Hồ sơ ứng viên</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span class="">Lịch phỏng vấn</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">school</span>
+<span class="">Sinh viên đã nhận</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-white/80 hover:bg-white/10 hover:text-white transition-all rounded-lg border-l-4 border-transparent text-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">grade</span>
+<span class="">Đánh giá sinh viên</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Wrapper -->
+<div class="flex-1 ml-0 md:ml-[260px] w-full min-h-screen bg-gray-50"><header class="sticky top-0 w-full z-30 bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-200 flex justify-between items-center px-8 py-4">
+<div class="flex items-center gap-6">
+<button class="md:hidden p-2 text-gray-600 rounded-full hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="hidden md:flex flex-col">
+<div class="flex items-center gap-2 text-xs text-gray-500 mb-1 font-['Inter']">
+<span class="">Trang chủ</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-gray-900 font-medium">Tổng quan</span>
+</div>
+<h2 class="text-lg font-bold text-gray-900">OJT Hub</h2>
+</div>
+<div class="hidden md:flex items-center gap-2 ml-4">
+<span class="px-3 py-1 bg-orange-50 text-[#f37021] text-xs font-semibold rounded-full border border-orange-100 font-['Inter']">Kỳ đang mở: Summer 2026</span>
+<span class="px-3 py-1 bg-blue-50 text-blue-600 text-xs font-semibold rounded-full border border-blue-100 font-['Inter']">Doanh nghiệp</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-gray-500 hover:bg-gray-100 rounded-full transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full"></span>
+</button>
+<div class="flex items-center gap-3 pl-4 border-l border-gray-200 cursor-pointer">
+<div class="text-right hidden sm:block font-['Inter']">
+<p class="text-sm font-semibold text-gray-900">FPT Software</p>
+<p class="text-[11px] text-gray-500">Quản trị viên</p>
+</div>
+<div class="h-9 w-9 rounded-full overflow-hidden border border-gray-200">
+<img alt="Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7LTL8PnQosndm0CJUbsXSjDP25_GRJ7Sfgm65VvXC6QxCIx8Xjrjo1QRFWeHCRAghQFqR0E4kmZbL-XCH6y4XlMhURig8kMlYu95alUHd9oEqWEyFeZgWmPayKZ567fqCCHGaco8JBiU5iJr9ctIGrkvEgibakwI6LVlQv8g2K4ogxNEB1V-ZYo15UlUDV3CqcjPWmoSUvFYaYJAcQ_PWzciN2Al6lSKvIggZeKHtZm9gagsf09t8j6HeULp2r8KAN5MN5u7dViI"/>
+</div>
+</div>
+</div>
+</header>
+<main class="p-6 md:p-8 max-w-7xl mx-auto"><!-- Header Section -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+<div>
+<h2 class="text-2xl font-bold text-gray-900">Tổng quan Doanh nghiệp</h2>
+</div>
+<div class="flex gap-3">
+<button class="px-4 py-2 bg-[#f37021] hover:bg-[#d9651d] text-white font-semibold rounded-lg shadow-sm hover:shadow-md transition-all flex items-center gap-2 font-['Inter']">
+<span class="material-symbols-outlined text-[18px]">download</span>
+                        Xuất báo cáo
+                    </button>
+</div>
+</div><div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-8">
+<!-- Copy of stats grid content from existing HTML -->
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#7AC143] flex flex-col gap-2 transition-transform hover:-translate-y-1">
+<div class="flex items-center justify-between text-gray-500 font-['Inter']">
+<span class="text-[10px] uppercase font-bold tracking-wider">Trạng thái</span>
+<span class="material-symbols-outlined text-[#7AC143]">check_circle</span>
+</div>
+<span class="text-base font-bold text-gray-900 mt-1">Đã duyệt</span>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#0072BC] flex flex-col gap-2 transition-transform hover:-translate-y-1">
+<div class="flex items-center justify-between text-gray-500 font-['Inter']">
+<span class="text-[10px] uppercase font-bold tracking-wider">Quota</span>
+<span class="material-symbols-outlined text-[#0072BC]">groups</span>
+</div>
+<div class="mt-1 flex items-baseline gap-1">
+<span class="text-xl font-bold text-gray-900">45</span>
+<span class="text-xs text-gray-500 font-['Inter']">SV</span>
+</div>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#f37021] flex flex-col gap-2 transition-transform hover:-translate-y-1">
+<div class="flex items-center justify-between text-gray-500 font-['Inter']">
+<span class="text-[10px] uppercase font-bold tracking-wider">Vị trí mới</span>
+<span class="material-symbols-outlined text-[#f37021]">work</span>
+</div>
+<span class="text-xl font-bold text-gray-900 mt-1">6</span>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#0072BC] flex flex-col gap-2 transition-transform hover:-translate-y-1">
+<div class="flex items-center justify-between text-gray-500 font-['Inter']">
+<span class="text-[10px] uppercase font-bold tracking-wider">HS Đã nhận</span>
+<span class="material-symbols-outlined text-[#0072BC]">description</span>
+</div>
+<span class="text-xl font-bold text-gray-900 mt-1">48</span>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#f37021] flex flex-col gap-2 transition-transform hover:-translate-y-1">
+<div class="flex items-center justify-between text-gray-500 font-['Inter']">
+<span class="text-[10px] uppercase font-bold tracking-wider">Shortlist</span>
+<span class="material-symbols-outlined text-[#f37021]">star</span>
+</div>
+<span class="text-xl font-bold text-gray-900 mt-1">12</span>
+</div>
+<div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#7AC143] flex flex-col gap-2 transition-transform hover:-translate-y-1">
+<div class="flex items-center justify-between text-gray-500 font-['Inter']">
+<span class="text-[10px] uppercase font-bold tracking-wider">Đã nhận</span>
+<span class="material-symbols-outlined text-[#7AC143]">person_add</span>
+</div>
+<span class="text-xl font-bold text-gray-900 mt-1">20</span>
+</div>
+</div><div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Left Column -->
+<div class="lg:col-span-2 space-y-8">
+<div class="bg-white rounded-2xl shadow-sm p-6">
+<div class="mb-4">
+<h3 class="text-lg font-bold text-gray-900">Tình hình quota</h3>
+<p class="text-sm text-gray-500 font-['Inter']">Tiến độ sử dụng quota kỳ Summer 2026</p>
+</div>
+<div class="mb-6">
+<div class="flex items-end justify-between mb-2">
+<div class="text-3xl font-bold text-gray-900">20 <span class="text-lg text-gray-500 font-medium font-['Inter']">/ 45 đã nhận</span></div>
+<div class="text-sm font-medium text-gray-500 font-['Inter']">Còn 25 slot có thể tiếp nhận</div>
+</div>
+<div class="w-full bg-gray-100 rounded-full h-3">
+<div class="bg-gradient-to-r from-[#f37021] to-[#7AC143] h-3 rounded-full" style="width: 44%"></div>
+</div>
+</div>
+<div class="space-y-4 font-['Inter']">
+<div>
+<div class="flex justify-between text-sm mb-1">
+<span class="font-medium text-gray-700">Kỹ thuật phần mềm</span>
+<span class="text-gray-500">15 / 20</span>
+</div>
+<div class="w-full bg-gray-100 rounded-full h-1.5">
+<div class="bg-[#0072BC] h-1.5 rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1">
+<span class="font-medium text-gray-700">Trí tuệ nhân tạo</span>
+<span class="text-gray-500">5 / 10</span>
+</div>
+<div class="w-full bg-gray-100 rounded-full h-1.5">
+<div class="bg-[#0072BC] h-1.5 rounded-full" style="width: 50%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-sm mb-1">
+<span class="font-medium text-gray-700">An toàn thông tin</span>
+<span class="text-gray-500">0 / 15</span>
+</div>
+<div class="w-full bg-gray-100 rounded-full h-1.5">
+<div class="bg-[#0072BC] h-1.5 rounded-full" style="width: 0%"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-sm p-6">
+<div class="flex justify-between items-center mb-4">
+<h3 class="text-lg font-bold text-gray-900">Hồ sơ ứng viên gần đây</h3>
+<a class="text-sm text-[#0072BC] hover:underline font-medium font-['Inter']" href="#">Xem tất cả</a>
+</div>
+<div class="space-y-4 font-['Inter']">
+<div class="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center font-bold text-sm">NA</div>
+<div>
+<h4 class="font-semibold text-gray-900 text-sm">Nguyễn Minh Anh</h4>
+<p class="text-xs text-gray-500">Java Backend</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 bg-gray-100 text-gray-600 text-xs font-medium rounded-full">Mới nộp</span>
+<button class="text-gray-400 hover:text-[#0072BC]"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-yellow-100 text-yellow-700 flex items-center justify-center font-bold text-sm">QH</div>
+<div>
+<h4 class="font-semibold text-gray-900 text-sm">Trần Quốc Huy</h4>
+<p class="text-xs text-gray-500">AI Engineer Intern</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 bg-yellow-100 text-yellow-700 text-xs font-medium rounded-full">Shortlist</span>
+<button class="text-gray-400 hover:text-[#0072BC]"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+</div>
+</div>
+<div class="flex items-center justify-between p-3 border border-gray-100 rounded-xl hover:bg-gray-50 transition-colors">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-sm">HN</div>
+<div>
+<h4 class="font-semibold text-gray-900 text-sm">Lê Hoàng Nam</h4>
+<p class="text-xs text-gray-500">QA Tester Intern</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 bg-blue-50 text-[#0072BC] text-xs font-medium rounded-full">Đã xem</span>
+<button class="text-gray-400 hover:text-[#0072BC]"><span class="material-symbols-outlined text-[20px]">visibility</span></button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column -->
+<div class="space-y-8">
+<div class="bg-white rounded-2xl shadow-sm p-6 border border-gray-100">
+<h3 class="text-lg font-bold text-gray-900 mb-4">Thao tác nhanh</h3>
+<div class="grid grid-cols-1 gap-3 font-['Inter']">
+<button class="flex items-center justify-center gap-2 w-full py-2.5 bg-[#f37021] hover:bg-[#d9651d] text-white font-semibold rounded-xl transition-colors">
+<span class="material-symbols-outlined text-[20px]">add</span>
+                Tạo vị trí OJT
+            </button>
+<button class="flex items-center justify-center gap-2 w-full py-2.5 border border-[#0072BC] text-[#0072BC] hover:bg-blue-50 font-semibold rounded-xl transition-colors">
+                Xem hồ sơ ứng viên
+            </button>
+<button class="flex items-center justify-center gap-2 w-full py-2.5 border border-[#0072BC] text-[#0072BC] hover:bg-blue-50 font-semibold rounded-xl transition-colors">
+                Cập nhật quota
+            </button>
+<button class="flex items-center justify-center gap-2 w-full py-2.5 border border-[#0072BC] text-[#0072BC] hover:bg-blue-50 font-semibold rounded-xl transition-colors">
+                Xem lịch phỏng vấn
+            </button>
+</div>
+</div>
+<div class="bg-white rounded-2xl shadow-sm p-6">
+<h3 class="text-lg font-bold text-gray-900 mb-4">Vị trí OJT đang hoạt động</h3>
+<div class="space-y-4 font-['Inter']">
+<div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-gray-900 text-sm">Java Backend Developer</h4>
+<span class="px-2 py-0.5 bg-green-100 text-[#7AC143] text-[10px] font-bold uppercase rounded">Đang mở</span>
+</div>
+<div class="flex flex-wrap items-center gap-3 text-xs text-gray-500">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span>Hạn: 30/06</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">description</span>Hồ sơ: 18</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">person</span>Slot: 8</div>
+</div>
+</div>
+<div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-gray-900 text-sm">Frontend React Developer</h4>
+<span class="px-2 py-0.5 bg-green-100 text-[#7AC143] text-[10px] font-bold uppercase rounded">Đang mở</span>
+</div>
+<div class="flex flex-wrap items-center gap-3 text-xs text-gray-500">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span>Hạn: 25/06</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">description</span>Hồ sơ: 12</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">person</span>Slot: 4</div>
+</div>
+</div>
+<div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-gray-900 text-sm">QA Tester Intern</h4>
+<span class="px-2 py-0.5 bg-green-100 text-[#7AC143] text-[10px] font-bold uppercase rounded">Đang mở</span>
+</div>
+<div class="flex flex-wrap items-center gap-3 text-xs text-gray-500">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span>Hạn: 10/07</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">description</span>Hồ sơ: 10</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">person</span>Slot: 5</div>
+</div>
+</div>
+<div class="p-4 border border-gray-100 rounded-xl hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-semibold text-gray-900 text-sm">Business Analyst Intern</h4>
+<span class="px-2 py-0.5 bg-green-100 text-[#7AC143] text-[10px] font-bold uppercase rounded">Đang mở</span>
+</div>
+<div class="flex flex-wrap items-center gap-3 text-xs text-gray-500">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span>Hạn: 05/07</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">description</span>Hồ sơ: 8</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">person</span>Slot: 3</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main></div>
+</body></html>
